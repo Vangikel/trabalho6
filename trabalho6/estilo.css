@@ -1,0 +1,24 @@
+body {
+  background-color: #f0f4f8;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #1a5276;
+}
+
+.list-group-item a {
+  color: #1a5276;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.list-group-item a:hover {
+  text-decoration: underline;
+}

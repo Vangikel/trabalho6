@@ -1,0 +1,184 @@
+/* ===== Reset e base ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  color: #333333;
+  background-color: #d6e4f0;
+}
+
+/* ===== Barra de navegação ===== */
+#navbar {
+  background-color: #1a5276;
+  padding: 0.6rem 1rem;
+}
+
+#navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+#navbar ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+#navbar ul li a:hover {
+  color: #aed6f1;
+}
+
+/* ===== Container principal ===== */
+#pagina {
+  width: 70%;
+  margin: 1.5rem auto;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.4rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  display: grid;
+  grid-template-areas:
+    "header  header"
+    "main    aside"
+    "footer  footer";
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+/* ===== Header ===== */
+header {
+  grid-area: header;
+  background-color: #1a5276;
+  color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.3rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.4rem;
+}
+
+header p {
+  font-size: 1rem;
+  color: #aed6f1;
+}
+
+/* ===== Main ===== */
+main {
+  grid-area: main;
+}
+
+main section {
+  margin-bottom: 1.5rem;
+}
+
+main h2 {
+  font-size: 1.2rem;
+  color: #1a5276;
+  border-bottom: 2px solid #1a5276;
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.7rem;
+}
+
+main p {
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+main ul {
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
+
+/* Tabela de horários */
+main table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+main table th,
+main table td {
+  border: 1px solid #cccccc;
+  padding: 0.5rem 0.8rem;
+  text-align: left;
+}
+
+main table thead {
+  background-color: #1a5276;
+  color: #ffffff;
+}
+
+main table tbody tr:nth-child(even) {
+  background-color: #eaf4fb;
+}
+
+/* ===== Aside ===== */
+aside {
+  grid-area: aside;
+  background-color: #eaf4fb;
+  padding: 1rem;
+  border-radius: 0.3rem;
+  border-left: 4px solid #1a5276;
+}
+
+aside h3 {
+  color: #1a5276;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+aside p,
+aside address {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+  font-style: normal;
+}
+
+aside hr {
+  border: none;
+  border-top: 1px solid #aed6f1;
+  margin: 0.8rem 0;
+}
+
+/* ===== Footer ===== */
+footer {
+  grid-area: footer;
+  background-color: #1a5276;
+  color: #ffffff;
+  text-align: center;
+  padding: 0.8rem;
+  border-radius: 0.3rem;
+  font-size: 0.9rem;
+}
+
+/* ===== Media query: smartphones (viewport < 500px) ===== */
+@media (max-width: 499px) {
+  #navbar {
+    display: none;
+  }
+
+  #pagina {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    grid-template-areas:
+      "header"
+      "main"
+      "aside"
+      "footer";
+    grid-template-columns: 1fr;
+  }
+}
